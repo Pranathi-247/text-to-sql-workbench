@@ -1,0 +1,8 @@
+{
+  "name": "TableSQL",
+  "description": "Convert raw text, notes, CSV, JSON, and logs into structured SQL tables with live SQL querying and multi-dialect export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
